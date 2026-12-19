@@ -1,15 +1,19 @@
-# Hi, I'm Jiatong Yang 👋
+# Hi, I'm JT 👋
 
-System Developer focused on backend services, system integration, and automation.
+Software Engineer focused on backend services, system integration, and automation.
 
 ### About Me
-- 💻 Working as a **System Developer**
+
+- 💻 Working as a **Software Engineer**
+- 🎓 Education: [Rutgers Public Informatics](https://bloustein.rutgers.edu/graduate/master-of-public-informatics/)
 - 🔧 Interested in backend architecture, API integration, data workflows, and Linux/Docker operations
 - 🌱 Exploring LLM tooling and agent-assisted development
-- ⚡ Fun fact: I debug better with coffee ☕
+- 📫 Contact: [jiatongy2023@gmail.com](mailto:jiatongy2023@gmail.com)
 
 ### Tech Stack
+
 `Python` · `TypeScript` · `SQL` · `FastAPI` · `Docker` · `MySQL` · `PostgreSQL` · `Linux`
 
 ---
-<sub>From JT · Previously [@jy9918](https://github.com/jy9918)</sub>
+
+<sub>Previously [@jy9918](https://github.com/jy9918)</sub>
