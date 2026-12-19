@@ -7,7 +7,7 @@
 - 🔭 Currently working on **surgical scheduling and multi-agent systems for operating room management**
 - 🌱 Learning **LLM agent orchestration, RAG pipelines, and healthcare interoperability**
 - 💬 Ask me about **Python, healthcare IT, multi-agent systems, medical device & consumable management**
-- 📫 Reach me at **[jtyangwork@gmail]**
+- 📫 Reach me at **[jiatongy2023@gmail.com ]**
 - ⚡ Fun fact: **I debug better with coffee ☕**
 
 ## 🛠️ Tech Stack
