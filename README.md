@@ -1,10 +1,10 @@
-# Hi, I'm JT 👋
-
-Software Engineer focused on backend services, system integration, and automation.
+<p align="center">
+  <img src="./banner.svg" alt="JT — Software Engineer" width="100%" />
+</p>
 
 ### About Me
 
-- 💻 Working as a **Software Engineer**
+- 💻 Working as a **Software Engineer** focused on backend services, system integration, and automation
 - 🔧 Interested in backend architecture, API integration, data workflows, and Linux/Docker operations
 - 🌱 Exploring LLM tooling and agent-assisted development
 - 📫 Contact: [jiatongy2023@gmail.com](mailto:jiatongy2023@gmail.com)
