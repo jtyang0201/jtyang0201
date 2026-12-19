@@ -5,10 +5,13 @@ Software Engineer focused on backend services, system integration, and automatio
 ### About Me
 
 - 💻 Working as a **Software Engineer**
-- 🎓 Education: [Rutgers Public Informatics](https://bloustein.rutgers.edu/graduate/master-of-public-informatics/)
 - 🔧 Interested in backend architecture, API integration, data workflows, and Linux/Docker operations
 - 🌱 Exploring LLM tooling and agent-assisted development
 - 📫 Contact: [jiatongy2023@gmail.com](mailto:jiatongy2023@gmail.com)
+
+### Education
+
+- **[Master of Public Informatics (MPI)](https://bloustein.rutgers.edu/graduate/public-informatics/)**, Rutgers University
 
 ### Tech Stack
 
